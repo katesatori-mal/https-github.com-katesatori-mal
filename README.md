@@ -33,13 +33,7 @@ Site for a nonprofit supporting the type 1 diabetes community, with donation pro
 
 ---
 
-## Also here
 
-**[The Fox Den](https://github.com/katesatori-mal/Hackathon-2024)** — Four browser mini games built during Hackathon 2024
-
-**[Tick Tack Toe](https://github.com/katesatori-mal/Tick-Tack-Toe-Python-Game)** — Terminal game in Python, currently being extended with computer opponent logic
-
----
 
 ## Competitions
 
